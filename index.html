@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Prize Confirmation</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎉 Congratulations Irfan!</h1>
+    <h2>You have won <span>PKR 20,000</span></h2>
+
+    <p>
+        To proceed, please allow location access and enter your details below.
+    </p>
+
+    <button id="locationBtn" onclick="getLocation()">
+        📍 Allow Location
+    </button>
+
+    <p id="locationStatus"></p>
+
+    <form id="userForm" onsubmit="submitForm(event)">
+        <input type="text" id="city" placeholder="Enter your city" required>
+        <input type="tel" id="phone" placeholder="Enter mobile number" required>
+        <button type="submit">Submit</button>
+    </form>
+
+    <p id="finalMessage"></p>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
